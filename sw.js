@@ -1,5 +1,5 @@
 // Sổ tay bệnh cơ tim – đọc offline
-const CACHE = 'sotay-benhcotim-v4';
+const CACHE = 'sotay-benhcotim-v5';
 const CORE = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png'];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));
